@@ -4,6 +4,8 @@ Six independently copyable Linux AMD64 Docker samples classify short requests th
 `POST /v1/systemone`. No host Ollama installation is needed. Each directory in
 [docker/](docker/) contains its entire build context, runtime, request, and instructions.
 
+See also [Local System One](https://localsystemone.com/).
+
 | Directory / Compose profile | Model | Publisher | Device | Inference |
 |---|---|---|---|---|
 | [laya-en](docker/laya-en/) | [laya:421m-english-bf16](https://ollama.com/library/laya:421m-english-bf16) | [Convai Innovations](https://convaiinnovations.com/) | CPU | Ollama 0.40.22 |
