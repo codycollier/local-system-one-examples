@@ -1,18 +1,18 @@
 """Contract tests; no weights, Docker, or third-party packages required."""
 from collections import Counter
-from contextlib import redirect_stdout, redirect_stderr
+from contextlib import redirect_stderr, redirect_stdout
 import copy
+import hashlib
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import importlib.util
 import io
-import hashlib
-import os
-import tempfile
-from unittest.mock import patch
 import json
+import os
 from pathlib import Path
+import tempfile
 import threading
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -93,6 +93,9 @@ class AdapterTests(unittest.TestCase):
 
     def test_bad_native_response(self):
         _, tasks = adapter.translate(self.data, 'model')
+        for native in [None, [], {'decision': []}, {'decision': {'label': []}}]:
+            with self.subTest(native=native), self.assertRaises(ValueError):
+                adapter.format_response(native, tasks, 'model')
         for item in [{'label': 'unknown', 'confidence': .7}, {'label': 'billing'},
                      {'label': 'billing', 'confidence': float('nan')},
                      {'label': 'billing', 'confidence': True}]:
@@ -136,7 +139,9 @@ class HttpTests(unittest.TestCase):
             def do_POST(self):
                 data = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
                 self.requests.append(data)
-                self.assert_path = self.path
+                if self.path != '/v1/systemone':
+                    self.send_error(404)
+                    return
                 if self.mode == 'http_error':
                     self.send_error(503)
                     return

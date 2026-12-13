@@ -31,13 +31,17 @@ def translate(data, model_name):
 
 
 def format_response(native, tasks, model_name):
+    if not isinstance(native, dict):
+        raise ValueError('native classifier response must be an object')
     answers = {}
     for name, task in tasks.items():
         item = native.get(name)
-        if not isinstance(item, dict) or item.get('label') not in task['labels']:
+        label = item.get('label') if isinstance(item, dict) else None
+        if not isinstance(label, str) or label not in task['labels']:
             raise ValueError('native classifier returned an unknown or missing label')
         confidence = item.get('confidence')
-        if isinstance(confidence, bool) or not isinstance(confidence, (float, int)) or not math.isfinite(confidence) or not 0 <= confidence <= 1:
+        if (isinstance(confidence, bool) or not isinstance(confidence, (float, int))
+                or not math.isfinite(confidence) or not 0 <= confidence <= 1):
             raise ValueError('native classifier returned invalid confidence')
-        answers[name] = {'type': 'choice', 'choice': item['label'], 'confidence': confidence}
+        answers[name] = {'type': 'choice', 'choice': label, 'confidence': confidence}
     return {'model': model_name, 'answers': answers}

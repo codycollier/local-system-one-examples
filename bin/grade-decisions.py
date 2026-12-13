@@ -4,6 +4,7 @@ import argparse
 from collections import Counter
 from http.client import HTTPException
 import json
+import math
 from pathlib import Path
 import sys
 import time
@@ -80,7 +81,6 @@ def grade(cases, outcomes):
 
 
 def positive_timeout(value):
-    import math
     result = float(value)
     if not math.isfinite(result) or result <= 0:
         raise argparse.ArgumentTypeError('timeout must be finite and positive')
@@ -95,7 +95,7 @@ def main(argv=None):
     parser.add_argument('--timeout', type=positive_timeout, default=60)
     args = parser.parse_args(argv)
     try:
-        cases = validate_cases(json.loads(args.cases.read_text()))
+        cases = validate_cases(json.loads(args.cases.read_text(encoding='utf-8')))
     except (OSError, ValueError) as exc:
         print(f'Invalid dataset: {exc}', file=sys.stderr)
         return 2

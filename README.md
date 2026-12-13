@@ -4,14 +4,14 @@ Six independently copyable Linux AMD64 Docker samples classify short requests th
 `POST /v1/systemone`. No host Ollama installation is needed. Each directory in
 [docker/](docker/) contains its entire build context, runtime, request, and instructions.
 
-| Directory / Compose profile | Model | Device | Inference |
-|---|---|---|---|
-| `laya-en` | `laya:421m-english-bf16` | CPU | Ollama 0.40.22 |
-| `laya-multi` | `laya:322m-multilingual-bf16` | CPU | Ollama 0.40.22 |
-| `tev1` | `tev1:0.8b-q8_0` | CPU | Ollama 0.40.22 |
-| `gliner` | `fastino/GLiNER2.5-Decide` | CPU | PyTorch + GLiNER2 native classification |
-| `strands` | `StrandsAgents/strands-decider-2B-qwen3.5-v1-2610` | CPU | Upstream Strands server |
-| `d1` | `d1:2b` | NVIDIA GPU | Ollama 0.40.22 + MLX CUDA |
+| Directory / Compose profile | Model | Publisher | Device | Inference |
+|---|---|---|---|---|
+| [laya-en](docker/laya-en/) | [laya:421m-english-bf16](https://ollama.com/library/laya:421m-english-bf16) | [Convai Innovations](https://convaiinnovations.com/) | CPU | Ollama 0.40.22 |
+| [laya-multi](docker/laya-multi/) | [laya:322m-multilingual-bf16](https://ollama.com/library/laya:322m-multilingual-bf16) | [Convai Innovations](https://convaiinnovations.com/) | CPU | Ollama 0.40.22 |
+| [tev1](docker/tev1/) | [tev1:0.8b-q8_0](https://ollama.com/library/tev1:0.8b-q8_0) | [Together AI](https://www.together.ai/) | CPU | Ollama 0.40.22 |
+| [gliner](docker/gliner/) | [fastino/GLiNER2.5-Decide](https://huggingface.co/fastino/GLiNER2.5-Decide) | [Fastino Labs](https://fastino.ai/) | CPU | PyTorch + GLiNER2 native classification |
+| [strands](docker/strands/) | [StrandsAgents/strands-decider-2B-qwen3.5-v1-2610](https://huggingface.co/StrandsAgents/strands-decider-2B-qwen3.5-v1-2610) | [Strands Agents](https://strandsagents.com/) / [AWS](https://aws.amazon.com/) | CPU | Upstream Strands server |
+| [d1](docker/d1/) | [d1:2b](https://ollama.com/library/d1:2b) | [Liquid AI](https://www.liquid.ai/) | NVIDIA GPU | Ollama 0.40.22 + MLX CUDA |
 
 Start with English Laya for a compact English example. Multilingual Laya accepts other
 languages; the benchmark here is English. Tev1 supplies an alternative quantized CPU
@@ -67,7 +67,9 @@ The native choice body is:
 ```
 
 The selected label appears at `answers.decision.choice`. Ollama and Strands also support
-native `noul` and `score` questions; consult their upstream API documentation for those
+native `noul` and `score` questions; consult the
+[Ollama System One API](https://docs.ollama.com/api/systemone) and
+[Strands Decider documentation](https://github.com/strands-labs/strands-decider) for those
 shapes. The GLiNER adapter accepts text state and **choice only**, returning HTTP 422 for
 unsupported types. It passes descriptions as native `labels`, instructions as `prompt`,
 and returns native confidence unchanged. It does not synthesize a probability distribution.

@@ -1,6 +1,8 @@
 # gliner
 
-Model: `fastino/GLiNER2.5-Decide`. Linux AMD64; CPU.
+Model: [fastino/GLiNER2.5-Decide](https://huggingface.co/fastino/GLiNER2.5-Decide)
+from [Fastino Labs](https://fastino.ai/). Linux AMD64; CPU.
+Native classifier: [GLiNER2](https://github.com/fastino-ai/GLiNER2).
 
 Copy this directory anywhere; builds require no neighboring files. From this directory:
 

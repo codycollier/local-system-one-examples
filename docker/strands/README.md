@@ -1,6 +1,9 @@
 # strands
 
-Model: `StrandsAgents/strands-decider-2B-qwen3.5-v1-2610`. Linux AMD64; CPU.
+Model: [StrandsAgents/strands-decider-2B-qwen3.5-v1-2610](https://huggingface.co/StrandsAgents/strands-decider-2B-qwen3.5-v1-2610).
+Linux AMD64; CPU. Publisher: [Strands Agents](https://strandsagents.com/),
+part of [AWS](https://aws.amazon.com/).
+Runtime and API: [Strands Decider](https://github.com/strands-labs/strands-decider).
 
 Copy this directory anywhere; builds require no neighboring files. From this directory:
 
@@ -31,7 +34,7 @@ CPU-only PyTorch wheels are installed before the pinned Python requirements. The
 revision is fixed in the application source. One worker owns the model and inference is
 serialized. `GET /health` describes readiness and placement. Model license: Apache-2.0.
 
-The fixed Hub snapshot is passed as a local checkpoint to the upstream `strands-decider
-serve --device cpu` command. This pins v1 without its unsupported CLI `--revision` flag.
+The fixed Hub snapshot is passed as a local checkpoint to the upstream
+`strands-decider serve --device cpu` command. This pins v1 without its unsupported CLI `--revision` flag.
 The upstream `fit_window` tokenizes without truncation and rejects oversized requests.
 Native `choice`, `noul`, and `score` questions are supported.

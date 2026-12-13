@@ -1,6 +1,8 @@
 # tev1
 
-Model: `tev1:0.8b-q8_0`. Linux AMD64; CPU.
+Model: [tev1:0.8b-q8_0](https://ollama.com/library/tev1:0.8b-q8_0)
+from [Together AI](https://www.together.ai/). Linux AMD64; CPU.
+Model license: Apache-2.0; training code notice: MIT.
 
 Copy this directory anywhere; builds require no neighboring files. From this directory:
 
@@ -32,4 +34,6 @@ GPU devices hidden, and an additional `<source-tag>-cpu` alias uses `num_gpu 0`.
 Readiness performs real choice inference and checks zero GPU allocation. The source model
 manifest is pinned in the Dockerfile; startup refuses an upstream tag change.
 Upstream runtime LICENSE and NOTICE files are retained under `/usr/local/lib/ollama`.
-CPU extraction was adapted from codycollier/mist-models `next-docker`.
+CPU extraction was adapted from [mist-models/next-docker](https://github.com/codycollier/mist-models/tree/main/next-docker).
+See the [Ollama release](https://github.com/ollama/ollama/releases/tag/v0.40.22)
+and [System One API](https://docs.ollama.com/api/systemone).

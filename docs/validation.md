@@ -56,7 +56,7 @@ PyTorch; GLiNER logs `device=cpu`, and Strands is started with `--device cpu` an
 native health details. d1 requires positive GPU allocation after real native inference.
 The raw lifecycle and placement observations are in [results/lifecycle.json](results/lifecycle.json).
 
-Validation also covers:
+The recorded validation also covers:
 
 - Eleven standard-library tests, including fixed dataset integrity, answer exclusion,
   grading denominator, malformed and unknown answers, local fake HTTP 503 and malformed

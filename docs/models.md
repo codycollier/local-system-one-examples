@@ -13,7 +13,7 @@ include tokenizer, configuration, documentation, and evaluation files.
 | gliner | Hub revision `9d1bfb848cd16d93ee56ccbc59cd92bf0f284d90` | 1.946 GB | Apache-2.0 |
 | strands | Hub revision `4d27d8d7edcfd6616806c8684e20e2673684e283` | 0.214 GB | Apache-2.0 |
 
-Strands additionally loads `Qwen/Qwen3.5-2B-Base` at
+Strands additionally loads [Qwen/Qwen3.5-2B-Base](https://huggingface.co/Qwen/Qwen3.5-2B-Base) at
 `b1485b2fa6dfa1287294f269f5fb618e03d52d7c` (about 4.57 GB including tokenizer and
 configuration; Apache-2.0). The pinned checkpoint's provenance records this revision,
 which upstream `load()` honors. `serve.py` checks it before starting the upstream server.
@@ -36,12 +36,19 @@ images use explicit release tags; OS package security updates are resolved at bu
 Ollama startup validates the pinned source manifest after downloading and refuses tag drift;
 Ollama verifies content-addressed weight blobs during pulls. Pin updates require review.
 
+Model publishers: [Convai Innovations](https://convaiinnovations.com/) (Laya),
+[Together AI](https://www.together.ai/) (Tev1), [Fastino Labs](https://fastino.ai/) (GLiNER),
+[Strands Agents](https://strandsagents.com/) / [AWS](https://aws.amazon.com/) (Strands),
+and [Liquid AI](https://www.liquid.ai/) (d1).
+
 Upstream references and license sources:
 
 - [Laya model card](https://ollama.com/library/laya:421m-english-bf16) and [multilingual tag](https://ollama.com/library/laya:322m-multilingual-bf16).
 - [Tev1 packages](https://ollama.com/library/tev1/tags) and [Q8 model details](https://ollama.com/library/tev1:0.8b-q8_0).
 - [GLiNER2.5-Decide card](https://huggingface.co/fastino/GLiNER2.5-Decide): additional CPU model options include its multilingual and 1B variants.
+- [Pinned GLiNER snapshot](https://huggingface.co/fastino/GLiNER2.5-Decide/tree/9d1bfb848cd16d93ee56ccbc59cd92bf0f284d90) and [native GLiNER2 runtime](https://github.com/fastino-ai/GLiNER2).
 - [Strands upstream examples](https://github.com/strands-labs/strands-decider) and [pinned model](https://huggingface.co/StrandsAgents/strands-decider-2B-qwen3.5-v1-2610): larger and newer models have separate resource needs.
+- [Pinned Strands snapshot](https://huggingface.co/StrandsAgents/strands-decider-2B-qwen3.5-v1-2610/tree/4d27d8d7edcfd6616806c8684e20e2673684e283) and [base-model snapshot](https://huggingface.co/Qwen/Qwen3.5-2B-Base/tree/b1485b2fa6dfa1287294f269f5fb618e03d52d7c).
 - [d1 2B model and license](https://ollama.com/library/d1:2b); the LFM Open License is distinct from Apache-2.0.
 - [Ollama 0.40.22 release assets and checksums](https://github.com/ollama/ollama/releases/tag/v0.40.22).
 - [CPU extraction inspiration](https://github.com/codycollier/mist-models/tree/main/next-docker).
