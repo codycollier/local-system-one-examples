@@ -1,0 +1,34 @@
+Accuracy: 73/100 (73.0%)
+explicit_rules: 12/20; request errors: 0
+priority: 12/20; request errors: 0
+request_intent: 17/20; request errors: 0
+sentiment: 14/20; request errors: 0
+support_routing: 18/20; request errors: 0
+Incorrect support_routing-03: expected=billing actual=shipping
+Incorrect support_routing-12: expected=sales actual=billing
+Incorrect priority-06: expected=high actual=critical
+Incorrect priority-07: expected=high actual=normal
+Incorrect priority-08: expected=high actual=critical
+Incorrect priority-09: expected=high actual=critical
+Incorrect priority-10: expected=high actual=normal
+Incorrect priority-13: expected=normal actual=critical
+Incorrect priority-17: expected=low actual=normal
+Incorrect priority-18: expected=low actual=normal
+Incorrect request_intent-15: expected=status actual=cancel
+Incorrect request_intent-17: expected=update actual=cancel
+Incorrect request_intent-20: expected=update actual=cancel
+Incorrect sentiment-11: expected=neutral actual=negative
+Incorrect sentiment-16: expected=mixed actual=negative
+Incorrect sentiment-17: expected=mixed actual=negative
+Incorrect sentiment-18: expected=mixed actual=negative
+Incorrect sentiment-19: expected=mixed actual=negative
+Incorrect sentiment-20: expected=mixed actual=negative
+Incorrect explicit_rules-06: expected=approve actual=reject
+Incorrect explicit_rules-07: expected=approve actual=reject
+Incorrect explicit_rules-08: expected=approve actual=reject
+Incorrect explicit_rules-09: expected=approve actual=reject
+Incorrect explicit_rules-10: expected=approve actual=reject
+Incorrect explicit_rules-11: expected=reject actual=approve
+Incorrect explicit_rules-19: expected=reject actual=approve
+Incorrect explicit_rules-20: expected=reject actual=approve
+Request errors: 0; elapsed: 5.33s

@@ -1,0 +1,15 @@
+Accuracy: 92/100 (92.0%)
+explicit_rules: 20/20; request errors: 0
+priority: 18/20; request errors: 0
+request_intent: 20/20; request errors: 0
+sentiment: 15/20; request errors: 0
+support_routing: 19/20; request errors: 0
+Incorrect support_routing-12: expected=sales actual=billing
+Incorrect priority-06: expected=high actual=critical
+Incorrect priority-10: expected=high actual=critical
+Incorrect sentiment-16: expected=mixed actual=negative
+Incorrect sentiment-17: expected=mixed actual=negative
+Incorrect sentiment-18: expected=mixed actual=negative
+Incorrect sentiment-19: expected=mixed actual=negative
+Incorrect sentiment-20: expected=mixed actual=negative
+Request errors: 0; elapsed: 35.51s

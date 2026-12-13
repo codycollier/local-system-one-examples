@@ -1,0 +1,4 @@
+CPU runtime extraction adapted from codycollier/mist-models next-docker.
+Ollama: https://github.com/ollama/ollama (MIT).
+Runtime library LICENSE and NOTICE files are preserved in /usr/local/lib/ollama.
+Model licenses are separate; see README.md.

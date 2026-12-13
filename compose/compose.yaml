@@ -1,0 +1,70 @@
+# Run exactly one profile: all services deliberately share the same host port.
+services:
+  laya-en:
+    profiles: [laya-en]
+    build:
+      context: ../docker/laya-en
+    image: decision-laya-en:local
+    platform: linux/amd64
+    ports: ["127.0.0.1:11435:11434"]
+    volumes: ["laya-en-models:/var/lib/ollama"]
+    stop_grace_period: 30s
+  laya-multi:
+    profiles: [laya-multi]
+    build:
+      context: ../docker/laya-multi
+    image: decision-laya-multi:local
+    platform: linux/amd64
+    ports: ["127.0.0.1:11435:11434"]
+    volumes: ["laya-multi-models:/var/lib/ollama"]
+    stop_grace_period: 30s
+  tev1:
+    profiles: [tev1]
+    build:
+      context: ../docker/tev1
+    image: decision-tev1:local
+    platform: linux/amd64
+    ports: ["127.0.0.1:11435:11434"]
+    volumes: ["tev1-models:/var/lib/ollama"]
+    stop_grace_period: 30s
+  gliner:
+    profiles: [gliner]
+    build:
+      context: ../docker/gliner
+    image: decision-gliner:local
+    platform: linux/amd64
+    ports: ["127.0.0.1:11435:11434"]
+    volumes: ["gliner-models:/var/lib/huggingface"]
+    stop_grace_period: 30s
+  strands:
+    profiles: [strands]
+    build:
+      context: ../docker/strands
+    image: decision-strands:local
+    platform: linux/amd64
+    ports: ["127.0.0.1:11435:11434"]
+    volumes: ["strands-models:/var/lib/huggingface"]
+    stop_grace_period: 30s
+  d1:
+    profiles: [d1]
+    build:
+      context: ../docker/d1
+    image: decision-d1:local
+    platform: linux/amd64
+    ports: ["127.0.0.1:11435:11434"]
+    volumes: ["d1-models:/var/lib/ollama"]
+    stop_grace_period: 30s
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+volumes:
+  laya-en-models:
+  laya-multi-models:
+  tev1-models:
+  gliner-models:
+  strands-models:
+  d1-models:

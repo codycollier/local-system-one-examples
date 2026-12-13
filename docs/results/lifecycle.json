@@ -1,0 +1,94 @@
+{
+  "dataset_sha256": "3b510e7d0aab0ae198685ad7e98bc23f5dd4260f964812757622da8fddc9a1ea",
+  "profiles": {
+    "laya-en": {
+      "startup_seconds": 0.05,
+      "grader_exit": 0,
+      "stats": "880.4MiB / 94.21GiB",
+      "shutdown_seconds": 0.17,
+      "exit_code": 143,
+      "cached_restart_seconds": 6.19
+    },
+    "laya-multi": {
+      "startup_seconds": 22.31,
+      "grader_exit": 0,
+      "stats": "820MiB / 94.21GiB",
+      "shutdown_seconds": 0.5,
+      "exit_code": 143,
+      "cached_restart_seconds": 6.2
+    },
+    "tev1": {
+      "startup_seconds": 823.73,
+      "grader_exit": 0,
+      "stats": "1.331GiB / 94.21GiB",
+      "shutdown_seconds": 0.2,
+      "exit_code": 143,
+      "cached_restart_seconds": 6.21
+    },
+    "gliner": {
+      "startup_seconds": 56.45,
+      "grader_exit": 0,
+      "stats": "2.62GiB / 94.21GiB",
+      "shutdown_seconds": 0.45,
+      "exit_code": 143,
+      "cached_restart_seconds": 12.23
+    },
+    "strands": {
+      "native_health": {
+        "status": "ok",
+        "model": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+        "checkpoint": "/var/lib/huggingface/hub/models--StrandsAgents--strands-decider-2B-qwen3.5-v1-2610/snapshots/4d27d8d7edcfd6616806c8684e20e2673684e283",
+        "base_model": "Qwen/Qwen3.5-2B-Base",
+        "max_length": 4096,
+        "temperature": 1.0545210242263665,
+        "device": "cpu",
+        "prefix_cache": true,
+        "vision": false
+      },
+      "stats": "9.655GiB / 94.21GiB",
+      "oversize_rejected": true,
+      "shutdown_seconds": 0.59,
+      "exit_code": 143,
+      "cached_restart_seconds": 368.22
+    },
+    "d1": {
+      "startup_seconds": 128.87,
+      "grader_exit": 1,
+      "placement": {
+        "models": [
+          {
+            "name": "d1:2b",
+            "model": "d1:2b",
+            "size": 3836532032,
+            "digest": "a3b89e90e6a3796b9d13b7ba73e274dc66e75b225266fcb07b2b2ffcdb6948a5",
+            "details": {
+              "parent_model": "",
+              "format": "safetensors",
+              "family": "",
+              "families": null,
+              "parameter_size": "",
+              "quantization_level": "BF16"
+            },
+            "expires_at": "2319-03-25T21:03:33.001950818Z",
+            "size_vram": 3836532032,
+            "context_length": 4096,
+            "runner": "mlx"
+          }
+        ]
+      },
+      "stats": "1.16GiB / 94.21GiB",
+      "shutdown_seconds": 0.44,
+      "exit_code": 143,
+      "cached_restart_seconds": 12.29
+    }
+  },
+  "cold_checks": {
+    "laya-en": {
+      "cold_startup_seconds": 26.26
+    },
+    "d1": {
+      "cold_startup_seconds": 209.14
+    },
+    "gliner_rejection": "GLiNER unsupported type: HTTP 422"
+  }
+}

@@ -1,0 +1,9 @@
+Accuracy: 97/100 (97.0%)
+explicit_rules: 20/20; request errors: 0
+priority: 19/20; request errors: 0
+request_intent: 20/20; request errors: 0
+sentiment: 18/20; request errors: 1
+support_routing: 20/20; request errors: 0
+Incorrect priority-08: expected=high actual=normal
+Incorrect sentiment-18: expected=mixed actual=negative
+Request errors: 1; elapsed: 9.97s

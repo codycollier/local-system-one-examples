@@ -1,0 +1,28 @@
+Accuracy: 79/100 (79.0%)
+explicit_rules: 16/20; request errors: 0
+priority: 11/20; request errors: 0
+request_intent: 20/20; request errors: 0
+sentiment: 15/20; request errors: 0
+support_routing: 17/20; request errors: 0
+Incorrect support_routing-11: expected=sales actual=billing
+Incorrect support_routing-13: expected=sales actual=billing
+Incorrect support_routing-14: expected=sales actual=billing
+Incorrect priority-06: expected=high actual=critical
+Incorrect priority-07: expected=high actual=normal
+Incorrect priority-08: expected=high actual=normal
+Incorrect priority-10: expected=high actual=critical
+Incorrect priority-16: expected=low actual=normal
+Incorrect priority-17: expected=low actual=normal
+Incorrect priority-18: expected=low actual=normal
+Incorrect priority-19: expected=low actual=normal
+Incorrect priority-20: expected=low actual=normal
+Incorrect sentiment-16: expected=mixed actual=negative
+Incorrect sentiment-17: expected=mixed actual=negative
+Incorrect sentiment-18: expected=mixed actual=negative
+Incorrect sentiment-19: expected=mixed actual=negative
+Incorrect sentiment-20: expected=mixed actual=negative
+Incorrect explicit_rules-07: expected=approve actual=reject
+Incorrect explicit_rules-16: expected=reject actual=approve
+Incorrect explicit_rules-18: expected=reject actual=approve
+Incorrect explicit_rules-19: expected=reject actual=approve
+Request errors: 0; elapsed: 12.26s

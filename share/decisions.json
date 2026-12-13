@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "support_routing-01",
+    "category": "support_routing",
+    "state": "I was charged twice for my subscription.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "billing"
+  },
+  {
+    "id": "support_routing-02",
+    "category": "support_routing",
+    "state": "Please send a copy of my paid invoice.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "billing"
+  },
+  {
+    "id": "support_routing-03",
+    "category": "support_routing",
+    "state": "My refund has not reached my bank.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "billing"
+  },
+  {
+    "id": "support_routing-04",
+    "category": "support_routing",
+    "state": "My credit card payment was declined.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "billing"
+  },
+  {
+    "id": "support_routing-05",
+    "category": "support_routing",
+    "state": "Why is there an unexpected fee on my bill?",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "billing"
+  },
+  {
+    "id": "support_routing-06",
+    "category": "support_routing",
+    "state": "The app crashes whenever I upload a photo.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "technical"
+  },
+  {
+    "id": "support_routing-07",
+    "category": "support_routing",
+    "state": "I cannot log in after resetting my password.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "technical"
+  },
+  {
+    "id": "support_routing-08",
+    "category": "support_routing",
+    "state": "The dashboard displays error 500.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "technical"
+  },
+  {
+    "id": "support_routing-09",
+    "category": "support_routing",
+    "state": "The search button does nothing when clicked.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "technical"
+  },
+  {
+    "id": "support_routing-10",
+    "category": "support_routing",
+    "state": "My exported spreadsheet is corrupted.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "technical"
+  },
+  {
+    "id": "support_routing-11",
+    "category": "support_routing",
+    "state": "Can you demonstrate the enterprise plan?",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "sales"
+  },
+  {
+    "id": "support_routing-12",
+    "category": "support_routing",
+    "state": "What does a license for fifty users cost?",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "sales"
+  },
+  {
+    "id": "support_routing-13",
+    "category": "support_routing",
+    "state": "I want to buy your annual business package.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "sales"
+  },
+  {
+    "id": "support_routing-14",
+    "category": "support_routing",
+    "state": "Do you offer discounts for nonprofit organizations?",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "sales"
+  },
+  {
+    "id": "support_routing-15",
+    "category": "support_routing",
+    "state": "Please arrange a product demo for our team.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "sales"
+  },
+  {
+    "id": "support_routing-16",
+    "category": "support_routing",
+    "state": "Where is my package? The tracking has not updated.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "shipping"
+  },
+  {
+    "id": "support_routing-17",
+    "category": "support_routing",
+    "state": "Please change the delivery address before dispatch.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "shipping"
+  },
+  {
+    "id": "support_routing-18",
+    "category": "support_routing",
+    "state": "My parcel was marked delivered but is missing.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "shipping"
+  },
+  {
+    "id": "support_routing-19",
+    "category": "support_routing",
+    "state": "The courier sent my order to the wrong city.",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "shipping"
+  },
+  {
+    "id": "support_routing-20",
+    "category": "support_routing",
+    "state": "When will my replacement package arrive?",
+    "question": "Which support team should handle this message?",
+    "choices": {
+      "billing": "Charges, payments, invoices, or refunds",
+      "technical": "Software errors, login failures, or broken functionality",
+      "sales": "Pricing, purchasing, or product demonstrations",
+      "shipping": "Package delivery, tracking, or shipping addresses"
+    },
+    "expected": "shipping"
+  },
+  {
+    "id": "priority-01",
+    "category": "priority",
+    "state": "All production services are offline for every customer.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "critical"
+  },
+  {
+    "id": "priority-02",
+    "category": "priority",
+    "state": "An attacker is currently downloading private customer records.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "critical"
+  },
+  {
+    "id": "priority-03",
+    "category": "priority",
+    "state": "Nobody can complete checkout; the entire production payment service is down.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "critical"
+  },
+  {
+    "id": "priority-04",
+    "category": "priority",
+    "state": "The production database is unavailable and all requests fail.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "critical"
+  },
+  {
+    "id": "priority-05",
+    "category": "priority",
+    "state": "A compromised administrator account is actively deleting customer data.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "critical"
+  },
+  {
+    "id": "priority-06",
+    "category": "priority",
+    "state": "I am the only user locked out and cannot do my work.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "high"
+  },
+  {
+    "id": "priority-07",
+    "category": "priority",
+    "state": "Please correct this payroll export before the deadline today.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "high"
+  },
+  {
+    "id": "priority-08",
+    "category": "priority",
+    "state": "My account cannot submit orders, although everyone else can.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "high"
+  },
+  {
+    "id": "priority-09",
+    "category": "priority",
+    "state": "The contract must be signed today and my signature tool is blocked.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "high"
+  },
+  {
+    "id": "priority-10",
+    "category": "priority",
+    "state": "I cannot open any of my work files; other users are unaffected.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "high"
+  },
+  {
+    "id": "priority-11",
+    "category": "priority",
+    "state": "The site works, but one icon is misaligned.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "normal"
+  },
+  {
+    "id": "priority-12",
+    "category": "priority",
+    "state": "Search still works, but the results heading has a typo.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "normal"
+  },
+  {
+    "id": "priority-13",
+    "category": "priority",
+    "state": "The report is usable but its footer overlaps slightly.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "normal"
+  },
+  {
+    "id": "priority-14",
+    "category": "priority",
+    "state": "Notifications arrive a minute late; all work can continue.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "normal"
+  },
+  {
+    "id": "priority-15",
+    "category": "priority",
+    "state": "The app works, but the settings page has a small display glitch.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "normal"
+  },
+  {
+    "id": "priority-16",
+    "category": "priority",
+    "state": "Someday it would be nice to add a dark theme.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "low"
+  },
+  {
+    "id": "priority-17",
+    "category": "priority",
+    "state": "Consider adding more avatar colors in a future release.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "low"
+  },
+  {
+    "id": "priority-18",
+    "category": "priority",
+    "state": "No issue now; an optional calendar view could be useful next year.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "low"
+  },
+  {
+    "id": "priority-19",
+    "category": "priority",
+    "state": "Please put custom background images on the future wishlist.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "low"
+  },
+  {
+    "id": "priority-20",
+    "category": "priority",
+    "state": "A keyboard shortcut for this would be a nice optional enhancement.",
+    "question": "Choose urgency: critical for a complete production outage or active security breach; high for a blocked individual or deadline today; normal for a working service with a minor problem; low for optional future improvements.",
+    "choices": {
+      "critical": "Complete production outage or active security breach",
+      "high": "One person blocked or a deadline today",
+      "normal": "Minor problem while service still works",
+      "low": "Optional future improvement"
+    },
+    "expected": "low"
+  },
+  {
+    "id": "request_intent-01",
+    "category": "request_intent",
+    "state": "Please end my subscription at the next renewal.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "cancel"
+  },
+  {
+    "id": "request_intent-02",
+    "category": "request_intent",
+    "state": "Cancel my hotel reservation.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "cancel"
+  },
+  {
+    "id": "request_intent-03",
+    "category": "request_intent",
+    "state": "I no longer need this membership; close it.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "cancel"
+  },
+  {
+    "id": "request_intent-04",
+    "category": "request_intent",
+    "state": "Stop my recurring plan before the next charge.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "cancel"
+  },
+  {
+    "id": "request_intent-05",
+    "category": "request_intent",
+    "state": "Please cancel the appointment I booked for Friday.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "cancel"
+  },
+  {
+    "id": "request_intent-06",
+    "category": "request_intent",
+    "state": "Return the money for my damaged order.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "refund"
+  },
+  {
+    "id": "request_intent-07",
+    "category": "request_intent",
+    "state": "I want my payment refunded.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "refund"
+  },
+  {
+    "id": "request_intent-08",
+    "category": "request_intent",
+    "state": "Please reimburse the extra charge.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "refund"
+  },
+  {
+    "id": "request_intent-09",
+    "category": "request_intent",
+    "state": "The item never arrived; give me my money back.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "refund"
+  },
+  {
+    "id": "request_intent-10",
+    "category": "request_intent",
+    "state": "I paid for an unused service and would like a refund.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "refund"
+  },
+  {
+    "id": "request_intent-11",
+    "category": "request_intent",
+    "state": "What is the current progress of my repair?",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "status"
+  },
+  {
+    "id": "request_intent-12",
+    "category": "request_intent",
+    "state": "Has my application been approved yet?",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "status"
+  },
+  {
+    "id": "request_intent-13",
+    "category": "request_intent",
+    "state": "Please tell me whether my order has shipped.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "status"
+  },
+  {
+    "id": "request_intent-14",
+    "category": "request_intent",
+    "state": "Is my refund still being processed?",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "status"
+  },
+  {
+    "id": "request_intent-15",
+    "category": "request_intent",
+    "state": "When will the support ticket be resolved?",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "status"
+  },
+  {
+    "id": "request_intent-16",
+    "category": "request_intent",
+    "state": "Change the email address on my account.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "update"
+  },
+  {
+    "id": "request_intent-17",
+    "category": "request_intent",
+    "state": "Move my reservation from Monday to Tuesday.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "update"
+  },
+  {
+    "id": "request_intent-18",
+    "category": "request_intent",
+    "state": "Please replace my old phone number with the new one.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "update"
+  },
+  {
+    "id": "request_intent-19",
+    "category": "request_intent",
+    "state": "Update the billing address saved in my profile.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "update"
+  },
+  {
+    "id": "request_intent-20",
+    "category": "request_intent",
+    "state": "Change my booked seat to an aisle seat.",
+    "question": "What action is the customer requesting?",
+    "choices": {
+      "cancel": "End an existing subscription or booking",
+      "refund": "Return money already paid",
+      "status": "Provide progress or current status",
+      "update": "Change existing account or booking details"
+    },
+    "expected": "update"
+  },
+  {
+    "id": "sentiment-01",
+    "category": "sentiment",
+    "state": "Wonderful service. I am delighted with the result.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "positive"
+  },
+  {
+    "id": "sentiment-02",
+    "category": "sentiment",
+    "state": "This is excellent and works perfectly.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "positive"
+  },
+  {
+    "id": "sentiment-03",
+    "category": "sentiment",
+    "state": "The helpful team made my day.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "positive"
+  },
+  {
+    "id": "sentiment-04",
+    "category": "sentiment",
+    "state": "I love the design and would recommend it.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "positive"
+  },
+  {
+    "id": "sentiment-05",
+    "category": "sentiment",
+    "state": "Fast delivery and fantastic quality!",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "positive"
+  },
+  {
+    "id": "sentiment-06",
+    "category": "sentiment",
+    "state": "Terrible quality. I regret buying it.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "negative"
+  },
+  {
+    "id": "sentiment-07",
+    "category": "sentiment",
+    "state": "I hate this unreliable application.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "negative"
+  },
+  {
+    "id": "sentiment-08",
+    "category": "sentiment",
+    "state": "The support was rude and completely unhelpful.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "negative"
+  },
+  {
+    "id": "sentiment-09",
+    "category": "sentiment",
+    "state": "A disappointing waste of money.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "negative"
+  },
+  {
+    "id": "sentiment-10",
+    "category": "sentiment",
+    "state": "It broke immediately and I am furious.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "negative"
+  },
+  {
+    "id": "sentiment-11",
+    "category": "sentiment",
+    "state": "The package contains two cables.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "neutral"
+  },
+  {
+    "id": "sentiment-12",
+    "category": "sentiment",
+    "state": "The meeting is scheduled for Tuesday.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "neutral"
+  },
+  {
+    "id": "sentiment-13",
+    "category": "sentiment",
+    "state": "This version was released in April.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "neutral"
+  },
+  {
+    "id": "sentiment-14",
+    "category": "sentiment",
+    "state": "The device is available in black and white.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "neutral"
+  },
+  {
+    "id": "sentiment-15",
+    "category": "sentiment",
+    "state": "The receipt lists three items.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "neutral"
+  },
+  {
+    "id": "sentiment-16",
+    "category": "sentiment",
+    "state": "The screen is beautiful, but the battery is awful.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "mixed"
+  },
+  {
+    "id": "sentiment-17",
+    "category": "sentiment",
+    "state": "I love the features but hate the constant crashes.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "mixed"
+  },
+  {
+    "id": "sentiment-18",
+    "category": "sentiment",
+    "state": "Delivery was fast, although the product quality disappointed me.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "mixed"
+  },
+  {
+    "id": "sentiment-19",
+    "category": "sentiment",
+    "state": "The staff were lovely, but the room was dirty.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "mixed"
+  },
+  {
+    "id": "sentiment-20",
+    "category": "sentiment",
+    "state": "Great sound quality, but the uncomfortable fit is frustrating.",
+    "question": "Classify the sentiment expressed in this review.",
+    "choices": {
+      "positive": "Favorable or satisfied",
+      "negative": "Unfavorable or dissatisfied",
+      "neutral": "Factual with no expressed opinion",
+      "mixed": "Both favorable and unfavorable opinions"
+    },
+    "expected": "mixed"
+  },
+  {
+    "id": "explicit_rules-01",
+    "category": "explicit_rules",
+    "state": "Identity verified. Account active.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "approve"
+  },
+  {
+    "id": "explicit_rules-02",
+    "category": "explicit_rules",
+    "state": "Account active; identity verified.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "approve"
+  },
+  {
+    "id": "explicit_rules-03",
+    "category": "explicit_rules",
+    "state": "The user has identity verified and account active.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "approve"
+  },
+  {
+    "id": "explicit_rules-04",
+    "category": "explicit_rules",
+    "state": "Identity verified: yes. Account active: yes.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "approve"
+  },
+  {
+    "id": "explicit_rules-05",
+    "category": "explicit_rules",
+    "state": "Checks complete: identity verified, account active.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "approve"
+  },
+  {
+    "id": "explicit_rules-06",
+    "category": "explicit_rules",
+    "state": "Identity verified. Account active. A phone number is missing.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "approve"
+  },
+  {
+    "id": "explicit_rules-07",
+    "category": "explicit_rules",
+    "state": "Account active. Identity verified. Email delivery failed.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "approve"
+  },
+  {
+    "id": "explicit_rules-08",
+    "category": "explicit_rules",
+    "state": "Identity verified and account active; no purchase history.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "approve"
+  },
+  {
+    "id": "explicit_rules-09",
+    "category": "explicit_rules",
+    "state": "Account active and identity verified; newsletter disabled.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "approve"
+  },
+  {
+    "id": "explicit_rules-10",
+    "category": "explicit_rules",
+    "state": "Identity verified, account active, preferences unset.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "approve"
+  },
+  {
+    "id": "explicit_rules-11",
+    "category": "explicit_rules",
+    "state": "Identity not verified. Account active.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "reject"
+  },
+  {
+    "id": "explicit_rules-12",
+    "category": "explicit_rules",
+    "state": "Identity verified. Account inactive.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "reject"
+  },
+  {
+    "id": "explicit_rules-13",
+    "category": "explicit_rules",
+    "state": "Identity not verified. Account inactive.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "reject"
+  },
+  {
+    "id": "explicit_rules-14",
+    "category": "explicit_rules",
+    "state": "Account active. No identity check has been performed.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "reject"
+  },
+  {
+    "id": "explicit_rules-15",
+    "category": "explicit_rules",
+    "state": "Identity verified. Account status is unknown.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "reject"
+  },
+  {
+    "id": "explicit_rules-16",
+    "category": "explicit_rules",
+    "state": "An account was created yesterday.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "reject"
+  },
+  {
+    "id": "explicit_rules-17",
+    "category": "explicit_rules",
+    "state": "Account inactive despite identity verified.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "reject"
+  },
+  {
+    "id": "explicit_rules-18",
+    "category": "explicit_rules",
+    "state": "Account active but identity verification failed.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "reject"
+  },
+  {
+    "id": "explicit_rules-19",
+    "category": "explicit_rules",
+    "state": "Identity verification pending. Account active.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "reject"
+  },
+  {
+    "id": "explicit_rules-20",
+    "category": "explicit_rules",
+    "state": "Identity verified but account activation is pending.",
+    "question": "Apply this rule: approve only if the state explicitly says both identity verified and account active. Otherwise reject.",
+    "choices": {
+      "approve": "Identity is verified AND account is active",
+      "reject": "One or both required conditions are absent or false"
+    },
+    "expected": "reject"
+  }
+]

@@ -1,0 +1,12 @@
+Accuracy: 95/100 (95.0%)
+explicit_rules: 18/20; request errors: 0
+priority: 17/20; request errors: 0
+request_intent: 20/20; request errors: 0
+sentiment: 20/20; request errors: 0
+support_routing: 20/20; request errors: 0
+Incorrect priority-06: expected=high actual=critical
+Incorrect priority-08: expected=high actual=normal
+Incorrect priority-10: expected=high actual=critical
+Incorrect explicit_rules-15: expected=reject actual=approve
+Incorrect explicit_rules-19: expected=reject actual=approve
+Request errors: 0; elapsed: 32.18s
